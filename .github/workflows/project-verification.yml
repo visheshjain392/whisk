@@ -131,4 +131,4 @@ jobs:
           if not counts: raise SystemExit('No checkable project files found')
           PY
       - run: "bun install --frozen-lockfile"
-      - run: "bun --filter frontend run build"
+      - run: "bun --filter frontend build"
